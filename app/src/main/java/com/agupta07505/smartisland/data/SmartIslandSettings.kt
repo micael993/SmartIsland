@@ -18,11 +18,11 @@ import org.json.JSONObject
 
 data class SmartIslandSettings(
     val enabled: Boolean = false,
-    val width: Float = 112f,
-    val height: Float = 34f,
+    val width: Float = 126f,
+    val height: Float = 37f,
     val xOffset: Float = 0f,
-    val yOffset: Float = 12f,
-    val cornerRadius: Float = 22f,
+    val yOffset: Float = 11f,
+    val cornerRadius: Float = 18.5f,
     val opacity: Float = 1f,
     val pillColor: Long = 0xFF000000L,
     val batteryColor: Long = 0xFF10B981L,
@@ -70,7 +70,7 @@ data class SmartIslandSettings(
     val autoExpandOnNotification: Boolean = true,
     /** False: nothing opens the island by itself while the phone is locked (cards still show in the pill). */
     val autoExpandOnLockScreen: Boolean = true,
-    val enableShadow: Boolean = true,
+    val enableShadow: Boolean = false,
     val expandedBlurEnabled: Boolean = true,
     val expandedBlurRadius: Float = 24f,
     /**
