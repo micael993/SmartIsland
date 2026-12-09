@@ -441,7 +441,7 @@
     <string name="expanded_battery_charging">Carregando</string>
     <string name="expanded_power_saver_active">Economia de energia ativa</string>
     <string name="expanded_connect_charger">Conecte o carregador</string>
-    <string name="expanded_until_full">%1$s até 100%</string>
+    <string name="expanded_until_full">%1$s até 100%%</string>
     <string name="expanded_hotspot_title">Hotspot móvel</string>
     <string name="expanded_hotspot_active">Ligamento Ativo</string>
     <string name="expanded_hotspot_device">1 Dispositivo Ligado</string>
